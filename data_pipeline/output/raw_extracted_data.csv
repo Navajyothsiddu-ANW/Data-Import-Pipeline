@@ -1,0 +1,101 @@
+file_name,file_type,text_length,tables_count,has_text,has_tables,error,extracted_text
+Ward 1980_Aged_Receivables_Detail as of 5 Mar'26.pdf,pdf,1368,0,True,False,None,"Aged Receivables Detail
+Alpha Pro Consulting DMCC
+5 Mar 2026                                                                                                                                                                                                                                                                                                                                                            Page 1 of 1
+Aged Receivables Detail
+Alpha Pro Consulting DMCC
+As at 5 March 2026
+Ageing by due date
+Contact contains WARD 1980 DECORATION DESIGN & IMPLEMENTATION LLC
+INVOICE DATE
+DUE DATE
+INVOICE NUMBER
+INVOICE REFERENCE
+CURRENT
+< 1 MONTH
+1 MONTH
+2 MONTHS
+3 MONTHS
+OLDER
+TOTAL
+WARD 1980 DECORATION DESIGN & IMPLEMENTATION LLC
+1 Sep 2025
+8 Sep 2025
+INV-8554
+Accounting Services
+-
+-
+-
+-
+-
+2,100.00
+2,100.00
+1 Nov 2025
+8 Nov 2025
+INV-9252
+Accounting Services
+-
+-
+-
+-
+2,100.00
+-
+2,100.00
+1 Dec 2025
+8 Dec 2025
+INV-9434
+Accounting Services
+-
+-
+-
+2,100.00
+-
+-
+2,100.00
+1 Jan 2026
+8 Jan 2026
+INV-9795
+Accounting Services
+-
+-
+2,100.00
+-
+-
+-
+2,100.00
+1 Feb 2026
+1 Feb 2026
+INV-10320
+Accounting Services -
+Termination fee
+-
+-
+6,300.00
+-
+-
+-
+6,300.00
+Total WARD 1980 DECORATION DESIGN & IMPLEMENTATION LLC
+-
+-
+8,400.00
+2,100.00
+2,100.00
+2,100.00
+14,700.00
+Total
+-
+-
+8,400.00
+2,100.00
+2,100.00
+2,100.00
+14,700.00
+Percentage of total
+-
+-
+57.14%
+14.29%
+14.29%
+14.29%
+100.00%"

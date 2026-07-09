@@ -1,0 +1,15 @@
+pandas>=1.5.0
+numpy>=1.21.0
+pdfplumber>=0.7.0
+python-docx>=0.8.11
+pytesseract>=0.3.10
+pdf2image>=1.16.0
+Pillow>=8.0.0
+openpyxl>=3.0.9
+xlrd>=2.0.1
+spacy>=3.4.0
+transformers>=4.20.0
+torch>=1.12.0
+sentence-transformers>=2.2.0
+scikit-learn>=1.0.0
+requests>=2.25.0

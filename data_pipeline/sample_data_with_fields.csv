@@ -1,0 +1,4 @@
+file_name,file_type,INVOICE DATE,DUE DATE,Invoice No,Invoice Amount,company name,customer name
+sample_invoice.pdf,pdf,2025-01-15,2025-02-15,INV-001,1500.00,ABC Corporation,John Smith
+sample_invoice.pdf,pdf,2025-01-20,2025-02-20,INV-002,2500.00,XYZ LLC,Jane Doe
+sample_invoice.pdf,pdf,2025-01-25,2025-02-25,INV-003,1800.00,Global Tech,Bob Johnson
